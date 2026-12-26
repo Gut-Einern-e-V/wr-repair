@@ -119,8 +119,8 @@ export const closedFaqEntries: FaqEntry[] = [
     answer: "Jeder Gegenstand, der wieder benutzbar geworden ist – selbst repariert, im Repair Café oder vom Fachbetrieb. Ein Moderationsteam hat jede Einreichung geprüft; erst nach der Freigabe hat sie gezählt.",
   },
   {
-    question: "Wann ist die Ziehung des Gewinnspiels?",
-    answer: "Die Ziehung steht noch aus. Wer gewonnen hat, wird per E-Mail benachrichtigt.",
+    question: "Wann war die Ziehung des Gewinnspiels?",
+    answer: "Zwei Wochen nach dem Rekord. Alle Gewinnerinnen und Gewinner sind benachrichtigt, die Preise sind auf dem Weg.",
     link: { href: "/gewinnspiel", label: "Zum Gewinnspiel" },
   },
   {

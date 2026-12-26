@@ -186,8 +186,8 @@ export default async function LotteryPage() {
   ]);
   const { submissionWindow, region, lotteryOrganizer: organizer } = settings;
   /* Nach der Aktion bleibt die Seite als Nachweis stehen: Bedingungen und
-     Preise unveraendert, aber ohne Aufforderung zum Mitmachen - die Ziehung
-     steht dann noch aus oder ist gelaufen. */
+     Preise unveraendert, aber ohne Aufforderung zum Mitmachen. Die Ziehung
+     2026 ist gelaufen. */
   const closed = campaignClosed(settings);
   const regionLabel = region.label || "Nordrhein-Westfalen";
   /* Ab dem Start der Teilnahme ist die Preisliste verbindlich (Issue #110).
@@ -210,7 +210,7 @@ export default async function LotteryPage() {
       {closed
         ? <>
             <p>{closedPeriodLine(submissionWindow.startAt, submissionWindow.endAt)} Die Teilnahme war kostenlos, freiwillig und hatte keinen Einfluss darauf, ob ein Beitrag für den Rekord zählt. Was es mit dem Rekord auf sich hat, steht auf der Seite <Link href="/about">Über das Projekt</Link>.</p>
-            <p>Die Ziehung steht noch aus – die Gewinnerinnen und Gewinner werden per E-Mail benachrichtigt.</p>
+            <p>Die Ziehung fand zwei Wochen nach dem Rekord statt. Alle Gewinnerinnen und Gewinner sind benachrichtigt, die Preise sind auf dem Weg.</p>
           </>
         : <p>Jede Reparatur, die du einreichst, kann am Gewinnspiel teilnehmen. Die Teilnahme ist kostenlos, freiwillig und hat keinen Einfluss darauf, ob dein Beitrag für den Rekord zählt. Was es mit dem Rekordversuch auf sich hat, steht unter <Link href="/#zahlen-und-fakten">Zahlen und Fakten</Link> und auf der Seite <Link href="/about">Über das Projekt</Link>.</p>}
     </section>
